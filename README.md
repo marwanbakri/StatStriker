@@ -7,6 +7,9 @@ A full-stack Flask + JavaScript Premier League analytics platform with:
 - Live gameweek scorers with auto-refresh
 
 ---
+## StatStriker — Premier League Predictive Analytics Platform
+
+**[Architecture & Design Decisions](./ARCHITECTURE.md)**
 
 ## Project Structure
 
